@@ -18,4 +18,4 @@ Voici comment il faut envoyer un mail:
    `};`
 
 
-`Meteor.call('emailFeedback',"l'adressemaildu correspondant","l'object",Blaze.toHTMLWithData(Template.mail,data));`
+`Meteor.call('emailFeedback',"l'adressemaildu correspondant","l'object",data);`
