@@ -7,9 +7,15 @@ Voici comment il faut envoyer un mail:
 
 `var data = {`
 
-    intro:"Ici ce que je veux mettre dans l'intro",
+                        `intro:"Bonjour Joseph !",`
 
-    message:"Voilà ce que je veux partager avec toi : lorem...."};
+			`important:"lorem1",`
+
+			`texte:"lorem 2",`
+
+			`encadre:"final2"`
+
+   `};`
 
 
 `Meteor.call('emailFeedback',"l'adressemaildu correspondant","l'object",Blaze.toHTMLWithData(Template.mail,data));`
