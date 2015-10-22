@@ -7,13 +7,13 @@ Voici comment il faut envoyer un mail:
 
 `var data = {`
 
-                        `intro:"Bonjour Joseph !",`
+                        intro:"Bonjour Joseph !",
 
-			`important:"lorem1",`
+			important:"lorem1",
 
-			`texte:"lorem 2",`
+			texte:"lorem 2",
 
-			`encadre:"final2"`
+			encadre:"final2"
 
    `};`
 
