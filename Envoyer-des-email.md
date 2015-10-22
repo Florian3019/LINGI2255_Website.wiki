@@ -1,12 +1,15 @@
 Ce petit wiki permettra de comprendre comment envoyer des mails. 
 Je mettrais à jour cette page si jamais je modifie des trucs.
-Par défaut c'est une adresse "bidon" qui envoie les mails (), si vous voulez la passer en argument suffit de me le dire ;)
+
+Par défaut c'est une adresse "bidon" qui envoie les mails (ingi2255groupf@asmae.com), si vous voulez la changer et la passer en argument suffit de me le dire ;)
 
 Voici comment il faut envoyer un mail:
 
 `var data = {`
-			`intro:"Ici ce que je veux mettre dans l'intro",`
-			`message:"Voilà ce que je veux partager avec toi : lorem...."`
-		`};`
+
+    intro:"Ici ce que je veux mettre dans l'intro",
+
+    message:"Voilà ce que je veux partager avec toi : lorem...."};
+
 
 `Meteor.call('emailFeedback',"l'adressemaildu correspondant","l'object",Blaze.toHTMLWithData(Template.mail,data));`
