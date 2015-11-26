@@ -5,7 +5,7 @@ Par défaut c'est une adresse "bidon" qui envoie les mails (ingi2255groupf@asmae
 
 Voici comment il faut envoyer un mail:
 
-[EDIT  25/11] il faut un userID pour envoyer les mails. Depuis le client : Meteor.userId()
+
 
 
 `var data = {`
@@ -21,4 +21,4 @@ Voici comment il faut envoyer un mail:
    `};`
 
 
-`Meteor.call('emailFeedback',"l'adressemaildu correspondant","l'object",data,nid);`
+`Meteor.call('emailFeedback',"l'adressemaildu correspondant","l'object",data);`
