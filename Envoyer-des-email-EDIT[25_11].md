@@ -1,5 +1,5 @@
 Ce petit wiki permettra de comprendre comment envoyer des mails. 
-Je mettrais à jour cette page si jamais je modifie des trucs.
+Je mettrai à jour cette page si jamais je modifie des trucs.
 
 Par défaut c'est une adresse "bidon" qui envoie les mails (ingi2255groupf@asmae.com), si vous voulez la changer et la passer en argument suffit de me le dire ;)
 
